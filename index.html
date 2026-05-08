@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>猪猪护理小课堂</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background: linear-gradient(135deg, #ffeef8 0%, #ffd6e0 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            max-width: 650px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(233, 30, 99, 0.15);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        /* 装饰元素 */
+        .pig-icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+            animation: bounce 1.5s infinite ease-in-out;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .decor {
+            position: absolute;
+            opacity: 0.1;
+            font-size: 100px;
+            color: #e91e63;
+        }
+        .decor-1 { top: -20px; left: -20px; }
+        .decor-2 { bottom: -20px; right: -20px; transform: rotate(180deg); }
+        h1 {
+            color: #e91e63;
+            font-size: 32px;
+            margin-bottom: 30px;
+        }
+        .care-list {
+            list-style: none;
+            text-align: left;
+        }
+        .care-list li {
+            background: #fff0f6;
+            padding: 15px 20px;
+            margin: 12px 0;
+            border-radius: 12px;
+            color: #555;
+            font-size: 16px;
+            line-height: 1.6;
+            transition: transform 0.2s ease;
+        }
+        .care-list li:hover {
+            transform: translateX(8px);
+            background: #ffe0ec;
+        }
+        .care-list li::before {
+            content: "🐷";
+            margin-right: 10px;
+        }
+        .footer {
+            margin-top: 30px;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- 装饰元素 -->
+        <div class="decor decor-1">🐽</div>
+        <div class="decor decor-2">🐷</div>
+
+        <div class="pig-icon">🐷</div>
+        <h1>猪猪护理小课堂</h1>
+
+        <ul class="care-list">
+            <li>保持猪舍干净干燥，定期清理粪便与垫料，减少细菌滋生。</li>
+            <li>提供充足干净的饮水，搭配营养均衡的饲料，保证猪猪健康成长。</li>
+            <li>定期清洁猪猪身体，保持皮肤卫生，避免寄生虫问题。</li>
+            <li>做好环境控温，冬季保暖、夏季防暑，避免猪猪应激生病。</li>
+            <li>每天观察猪猪的精神状态与食欲，发现异常及时处理。</li>
+        </ul>
+
+        <div class="footer">
+            用心呵护，猪猪健康成长 💗
+        </div>
+    </div>
+</body>
+</html>
